@@ -2,6 +2,11 @@
 
 Este repositório documenta o projeto de Trabalho de Conclusão de Curso (TCC) com foco na identificação e exploração de vulnerabilidades críticas em APIs RESTful, utilizando a aplicação vulnerável chamada crAPI desenvolvida pela OWASP. Está aplicação foi criada de forma vulnerável propositalmente.
 
+## Relatório executivo
+
+Resumo dos 5 achados validados, severidade, impacto, mitigação e limitações:
+**[RELATORIO-EXECUTIVO.md](RELATORIO-EXECUTIVO.md)**.
+
 ## Objetivo
 
 Demonstrar de forma prática, como vulnerabilidades como **Broken Object Level Authorization (BOLA)** e **Broken Authentication**, podem ser exploradas por atacantes, e apresentar boas práticas de mitigação baseadas no OWASP Top 10.
@@ -18,9 +23,9 @@ Sessões da norma PTES:
 - [Intelligence Gathering](https://github.com/ViniciusH97/Analise-Vulnerabilidades-API-crAPI/tree/main/2%20-%20Intelligence%20Gathering)
 - [Threat Modeling](https://github.com/ViniciusH97/Analise-Vulnerabilidades-API-crAPI/tree/main/3%20-%20Threat%20Modeling)
 - [Vulnerability Analysis](https://github.com/ViniciusH97/Analise-Vulnerabilidades-API-crAPI/tree/main/4%20-%20Vulnerability%20Analysis)
-- [Exploitation](https://github.com/ViniciusH97/Analise-Vulnerabilidades-API-crAPI/tree/main/4%20-%20Vulnerability%20Analysis)
+- [Exploitation](https://github.com/ViniciusH97/Analise-Vulnerabilidades-API-crAPI/tree/main/5%20-%20Exploitation)
 - [Post Exploitation](https://github.com/ViniciusH97/Analise-Vulnerabilidades-API-crAPI/tree/main/6%20-%20Post%20Exploitation)
-- [Reporting](https://github.com/ViniciusH97/Analise-Vulnerabilidades-API-crAPI/tree/main)
+- [Reporting](RELATORIO-EXECUTIVO.md)
 
 ## Tecnologias Utilizadas
 
